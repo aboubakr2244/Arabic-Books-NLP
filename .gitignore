@@ -1,0 +1,10 @@
+# Do NOT ignore data/ and results/ : the professor wants the corpus and the results in the repo
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# fake test data (make_sample_data.py)
+data_sample/
+results_sample/
