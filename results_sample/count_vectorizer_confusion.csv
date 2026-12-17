@@ -1,0 +1,181 @@
+representation,classifier,true_theme,predicted_theme,count
+Count Vectorizer,SVM,history,history,20
+Count Vectorizer,SVM,history,novels,0
+Count Vectorizer,SVM,history,philosophy,0
+Count Vectorizer,SVM,history,plays,1
+Count Vectorizer,SVM,history,politics,3
+Count Vectorizer,SVM,history,science,1
+Count Vectorizer,SVM,novels,history,0
+Count Vectorizer,SVM,novels,novels,24
+Count Vectorizer,SVM,novels,philosophy,0
+Count Vectorizer,SVM,novels,plays,1
+Count Vectorizer,SVM,novels,politics,0
+Count Vectorizer,SVM,novels,science,0
+Count Vectorizer,SVM,philosophy,history,0
+Count Vectorizer,SVM,philosophy,novels,0
+Count Vectorizer,SVM,philosophy,philosophy,23
+Count Vectorizer,SVM,philosophy,plays,0
+Count Vectorizer,SVM,philosophy,politics,1
+Count Vectorizer,SVM,philosophy,science,1
+Count Vectorizer,SVM,plays,history,0
+Count Vectorizer,SVM,plays,novels,1
+Count Vectorizer,SVM,plays,philosophy,0
+Count Vectorizer,SVM,plays,plays,6
+Count Vectorizer,SVM,plays,politics,0
+Count Vectorizer,SVM,plays,science,1
+Count Vectorizer,SVM,politics,history,0
+Count Vectorizer,SVM,politics,novels,0
+Count Vectorizer,SVM,politics,philosophy,1
+Count Vectorizer,SVM,politics,plays,1
+Count Vectorizer,SVM,politics,politics,23
+Count Vectorizer,SVM,politics,science,0
+Count Vectorizer,SVM,science,history,0
+Count Vectorizer,SVM,science,novels,1
+Count Vectorizer,SVM,science,philosophy,1
+Count Vectorizer,SVM,science,plays,0
+Count Vectorizer,SVM,science,politics,0
+Count Vectorizer,SVM,science,science,23
+Count Vectorizer,Decision Tree,history,history,13
+Count Vectorizer,Decision Tree,history,novels,2
+Count Vectorizer,Decision Tree,history,philosophy,4
+Count Vectorizer,Decision Tree,history,plays,0
+Count Vectorizer,Decision Tree,history,politics,4
+Count Vectorizer,Decision Tree,history,science,2
+Count Vectorizer,Decision Tree,novels,history,4
+Count Vectorizer,Decision Tree,novels,novels,15
+Count Vectorizer,Decision Tree,novels,philosophy,0
+Count Vectorizer,Decision Tree,novels,plays,2
+Count Vectorizer,Decision Tree,novels,politics,0
+Count Vectorizer,Decision Tree,novels,science,4
+Count Vectorizer,Decision Tree,philosophy,history,4
+Count Vectorizer,Decision Tree,philosophy,novels,0
+Count Vectorizer,Decision Tree,philosophy,philosophy,10
+Count Vectorizer,Decision Tree,philosophy,plays,2
+Count Vectorizer,Decision Tree,philosophy,politics,7
+Count Vectorizer,Decision Tree,philosophy,science,2
+Count Vectorizer,Decision Tree,plays,history,0
+Count Vectorizer,Decision Tree,plays,novels,2
+Count Vectorizer,Decision Tree,plays,philosophy,2
+Count Vectorizer,Decision Tree,plays,plays,0
+Count Vectorizer,Decision Tree,plays,politics,0
+Count Vectorizer,Decision Tree,plays,science,4
+Count Vectorizer,Decision Tree,politics,history,2
+Count Vectorizer,Decision Tree,politics,novels,3
+Count Vectorizer,Decision Tree,politics,philosophy,3
+Count Vectorizer,Decision Tree,politics,plays,0
+Count Vectorizer,Decision Tree,politics,politics,15
+Count Vectorizer,Decision Tree,politics,science,2
+Count Vectorizer,Decision Tree,science,history,4
+Count Vectorizer,Decision Tree,science,novels,2
+Count Vectorizer,Decision Tree,science,philosophy,1
+Count Vectorizer,Decision Tree,science,plays,1
+Count Vectorizer,Decision Tree,science,politics,2
+Count Vectorizer,Decision Tree,science,science,15
+Count Vectorizer,Random Forest,history,history,17
+Count Vectorizer,Random Forest,history,novels,1
+Count Vectorizer,Random Forest,history,philosophy,2
+Count Vectorizer,Random Forest,history,plays,0
+Count Vectorizer,Random Forest,history,politics,2
+Count Vectorizer,Random Forest,history,science,3
+Count Vectorizer,Random Forest,novels,history,1
+Count Vectorizer,Random Forest,novels,novels,24
+Count Vectorizer,Random Forest,novels,philosophy,0
+Count Vectorizer,Random Forest,novels,plays,0
+Count Vectorizer,Random Forest,novels,politics,0
+Count Vectorizer,Random Forest,novels,science,0
+Count Vectorizer,Random Forest,philosophy,history,1
+Count Vectorizer,Random Forest,philosophy,novels,0
+Count Vectorizer,Random Forest,philosophy,philosophy,21
+Count Vectorizer,Random Forest,philosophy,plays,0
+Count Vectorizer,Random Forest,philosophy,politics,2
+Count Vectorizer,Random Forest,philosophy,science,1
+Count Vectorizer,Random Forest,plays,history,1
+Count Vectorizer,Random Forest,plays,novels,3
+Count Vectorizer,Random Forest,plays,philosophy,2
+Count Vectorizer,Random Forest,plays,plays,0
+Count Vectorizer,Random Forest,plays,politics,1
+Count Vectorizer,Random Forest,plays,science,1
+Count Vectorizer,Random Forest,politics,history,1
+Count Vectorizer,Random Forest,politics,novels,2
+Count Vectorizer,Random Forest,politics,philosophy,1
+Count Vectorizer,Random Forest,politics,plays,0
+Count Vectorizer,Random Forest,politics,politics,20
+Count Vectorizer,Random Forest,politics,science,1
+Count Vectorizer,Random Forest,science,history,0
+Count Vectorizer,Random Forest,science,novels,0
+Count Vectorizer,Random Forest,science,philosophy,0
+Count Vectorizer,Random Forest,science,plays,0
+Count Vectorizer,Random Forest,science,politics,0
+Count Vectorizer,Random Forest,science,science,25
+Count Vectorizer,KNN,history,history,15
+Count Vectorizer,KNN,history,novels,0
+Count Vectorizer,KNN,history,philosophy,0
+Count Vectorizer,KNN,history,plays,3
+Count Vectorizer,KNN,history,politics,6
+Count Vectorizer,KNN,history,science,1
+Count Vectorizer,KNN,novels,history,1
+Count Vectorizer,KNN,novels,novels,23
+Count Vectorizer,KNN,novels,philosophy,0
+Count Vectorizer,KNN,novels,plays,0
+Count Vectorizer,KNN,novels,politics,0
+Count Vectorizer,KNN,novels,science,1
+Count Vectorizer,KNN,philosophy,history,4
+Count Vectorizer,KNN,philosophy,novels,1
+Count Vectorizer,KNN,philosophy,philosophy,12
+Count Vectorizer,KNN,philosophy,plays,0
+Count Vectorizer,KNN,philosophy,politics,5
+Count Vectorizer,KNN,philosophy,science,3
+Count Vectorizer,KNN,plays,history,3
+Count Vectorizer,KNN,plays,novels,2
+Count Vectorizer,KNN,plays,philosophy,0
+Count Vectorizer,KNN,plays,plays,2
+Count Vectorizer,KNN,plays,politics,0
+Count Vectorizer,KNN,plays,science,1
+Count Vectorizer,KNN,politics,history,1
+Count Vectorizer,KNN,politics,novels,1
+Count Vectorizer,KNN,politics,philosophy,1
+Count Vectorizer,KNN,politics,plays,1
+Count Vectorizer,KNN,politics,politics,20
+Count Vectorizer,KNN,politics,science,1
+Count Vectorizer,KNN,science,history,1
+Count Vectorizer,KNN,science,novels,1
+Count Vectorizer,KNN,science,philosophy,1
+Count Vectorizer,KNN,science,plays,1
+Count Vectorizer,KNN,science,politics,0
+Count Vectorizer,KNN,science,science,21
+Count Vectorizer,Logistic Regression,history,history,20
+Count Vectorizer,Logistic Regression,history,novels,0
+Count Vectorizer,Logistic Regression,history,philosophy,0
+Count Vectorizer,Logistic Regression,history,plays,0
+Count Vectorizer,Logistic Regression,history,politics,4
+Count Vectorizer,Logistic Regression,history,science,1
+Count Vectorizer,Logistic Regression,novels,history,0
+Count Vectorizer,Logistic Regression,novels,novels,25
+Count Vectorizer,Logistic Regression,novels,philosophy,0
+Count Vectorizer,Logistic Regression,novels,plays,0
+Count Vectorizer,Logistic Regression,novels,politics,0
+Count Vectorizer,Logistic Regression,novels,science,0
+Count Vectorizer,Logistic Regression,philosophy,history,0
+Count Vectorizer,Logistic Regression,philosophy,novels,0
+Count Vectorizer,Logistic Regression,philosophy,philosophy,22
+Count Vectorizer,Logistic Regression,philosophy,plays,0
+Count Vectorizer,Logistic Regression,philosophy,politics,1
+Count Vectorizer,Logistic Regression,philosophy,science,2
+Count Vectorizer,Logistic Regression,plays,history,0
+Count Vectorizer,Logistic Regression,plays,novels,1
+Count Vectorizer,Logistic Regression,plays,philosophy,0
+Count Vectorizer,Logistic Regression,plays,plays,6
+Count Vectorizer,Logistic Regression,plays,politics,0
+Count Vectorizer,Logistic Regression,plays,science,1
+Count Vectorizer,Logistic Regression,politics,history,0
+Count Vectorizer,Logistic Regression,politics,novels,0
+Count Vectorizer,Logistic Regression,politics,philosophy,1
+Count Vectorizer,Logistic Regression,politics,plays,0
+Count Vectorizer,Logistic Regression,politics,politics,24
+Count Vectorizer,Logistic Regression,politics,science,0
+Count Vectorizer,Logistic Regression,science,history,0
+Count Vectorizer,Logistic Regression,science,novels,1
+Count Vectorizer,Logistic Regression,science,philosophy,0
+Count Vectorizer,Logistic Regression,science,plays,0
+Count Vectorizer,Logistic Regression,science,politics,0
+Count Vectorizer,Logistic Regression,science,science,24

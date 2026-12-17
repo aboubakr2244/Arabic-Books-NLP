@@ -1,0 +1,6 @@
+representation,classifier,accuracy,precision,recall,f1,f1_std
+Count Vectorizer,SVM,0.8954,0.8849,0.87,0.8663,0.0758
+Count Vectorizer,Decision Tree,0.5103,0.4725,0.4533,0.4313,0.0873
+Count Vectorizer,Random Forest,0.8054,0.689,0.7133,0.69,0.0447
+Count Vectorizer,KNN,0.6994,0.689,0.6567,0.6359,0.1079
+Count Vectorizer,Logistic Regression,0.91,0.8994,0.8833,0.8825,0.0755

@@ -1,0 +1,6 @@
+representation,classifier,accuracy,precision,recall,f1,f1_std
+Word2Vec,SVM,0.7826,0.6693,0.6933,0.6705,0.0666
+Word2Vec,Decision Tree,0.6943,0.662,0.65,0.6312,0.1224
+Word2Vec,Random Forest,0.8208,0.7485,0.7467,0.7367,0.0551
+Word2Vec,KNN,0.798,0.7502,0.7367,0.7262,0.0552
+Word2Vec,Logistic Regression,0.7826,0.6627,0.6933,0.6664,0.0871

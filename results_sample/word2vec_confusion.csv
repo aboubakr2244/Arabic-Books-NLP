@@ -1,0 +1,181 @@
+representation,classifier,true_theme,predicted_theme,count
+Word2Vec,SVM,history,history,16
+Word2Vec,SVM,history,novels,0
+Word2Vec,SVM,history,philosophy,2
+Word2Vec,SVM,history,plays,0
+Word2Vec,SVM,history,politics,6
+Word2Vec,SVM,history,science,1
+Word2Vec,SVM,novels,history,0
+Word2Vec,SVM,novels,novels,25
+Word2Vec,SVM,novels,philosophy,0
+Word2Vec,SVM,novels,plays,0
+Word2Vec,SVM,novels,politics,0
+Word2Vec,SVM,novels,science,0
+Word2Vec,SVM,philosophy,history,0
+Word2Vec,SVM,philosophy,novels,0
+Word2Vec,SVM,philosophy,philosophy,23
+Word2Vec,SVM,philosophy,plays,0
+Word2Vec,SVM,philosophy,politics,2
+Word2Vec,SVM,philosophy,science,0
+Word2Vec,SVM,plays,history,1
+Word2Vec,SVM,plays,novels,3
+Word2Vec,SVM,plays,philosophy,0
+Word2Vec,SVM,plays,plays,0
+Word2Vec,SVM,plays,politics,3
+Word2Vec,SVM,plays,science,1
+Word2Vec,SVM,politics,history,5
+Word2Vec,SVM,politics,novels,0
+Word2Vec,SVM,politics,philosophy,1
+Word2Vec,SVM,politics,plays,0
+Word2Vec,SVM,politics,politics,19
+Word2Vec,SVM,politics,science,0
+Word2Vec,SVM,science,history,0
+Word2Vec,SVM,science,novels,1
+Word2Vec,SVM,science,philosophy,3
+Word2Vec,SVM,science,plays,0
+Word2Vec,SVM,science,politics,0
+Word2Vec,SVM,science,science,21
+Word2Vec,Decision Tree,history,history,15
+Word2Vec,Decision Tree,history,novels,2
+Word2Vec,Decision Tree,history,philosophy,0
+Word2Vec,Decision Tree,history,plays,1
+Word2Vec,Decision Tree,history,politics,5
+Word2Vec,Decision Tree,history,science,2
+Word2Vec,Decision Tree,novels,history,0
+Word2Vec,Decision Tree,novels,novels,20
+Word2Vec,Decision Tree,novels,philosophy,0
+Word2Vec,Decision Tree,novels,plays,4
+Word2Vec,Decision Tree,novels,politics,1
+Word2Vec,Decision Tree,novels,science,0
+Word2Vec,Decision Tree,philosophy,history,0
+Word2Vec,Decision Tree,philosophy,novels,0
+Word2Vec,Decision Tree,philosophy,philosophy,20
+Word2Vec,Decision Tree,philosophy,plays,1
+Word2Vec,Decision Tree,philosophy,politics,2
+Word2Vec,Decision Tree,philosophy,science,2
+Word2Vec,Decision Tree,plays,history,1
+Word2Vec,Decision Tree,plays,novels,2
+Word2Vec,Decision Tree,plays,philosophy,1
+Word2Vec,Decision Tree,plays,plays,2
+Word2Vec,Decision Tree,plays,politics,1
+Word2Vec,Decision Tree,plays,science,1
+Word2Vec,Decision Tree,politics,history,5
+Word2Vec,Decision Tree,politics,novels,0
+Word2Vec,Decision Tree,politics,philosophy,4
+Word2Vec,Decision Tree,politics,plays,0
+Word2Vec,Decision Tree,politics,politics,15
+Word2Vec,Decision Tree,politics,science,1
+Word2Vec,Decision Tree,science,history,0
+Word2Vec,Decision Tree,science,novels,0
+Word2Vec,Decision Tree,science,philosophy,3
+Word2Vec,Decision Tree,science,plays,2
+Word2Vec,Decision Tree,science,politics,0
+Word2Vec,Decision Tree,science,science,20
+Word2Vec,Random Forest,history,history,18
+Word2Vec,Random Forest,history,novels,0
+Word2Vec,Random Forest,history,philosophy,2
+Word2Vec,Random Forest,history,plays,0
+Word2Vec,Random Forest,history,politics,4
+Word2Vec,Random Forest,history,science,1
+Word2Vec,Random Forest,novels,history,0
+Word2Vec,Random Forest,novels,novels,25
+Word2Vec,Random Forest,novels,philosophy,0
+Word2Vec,Random Forest,novels,plays,0
+Word2Vec,Random Forest,novels,politics,0
+Word2Vec,Random Forest,novels,science,0
+Word2Vec,Random Forest,philosophy,history,0
+Word2Vec,Random Forest,philosophy,novels,0
+Word2Vec,Random Forest,philosophy,philosophy,22
+Word2Vec,Random Forest,philosophy,plays,0
+Word2Vec,Random Forest,philosophy,politics,3
+Word2Vec,Random Forest,philosophy,science,0
+Word2Vec,Random Forest,plays,history,0
+Word2Vec,Random Forest,plays,novels,3
+Word2Vec,Random Forest,plays,philosophy,0
+Word2Vec,Random Forest,plays,plays,2
+Word2Vec,Random Forest,plays,politics,2
+Word2Vec,Random Forest,plays,science,1
+Word2Vec,Random Forest,politics,history,4
+Word2Vec,Random Forest,politics,novels,0
+Word2Vec,Random Forest,politics,philosophy,2
+Word2Vec,Random Forest,politics,plays,1
+Word2Vec,Random Forest,politics,politics,18
+Word2Vec,Random Forest,politics,science,0
+Word2Vec,Random Forest,science,history,0
+Word2Vec,Random Forest,science,novels,0
+Word2Vec,Random Forest,science,philosophy,1
+Word2Vec,Random Forest,science,plays,0
+Word2Vec,Random Forest,science,politics,0
+Word2Vec,Random Forest,science,science,24
+Word2Vec,KNN,history,history,13
+Word2Vec,KNN,history,novels,0
+Word2Vec,KNN,history,philosophy,1
+Word2Vec,KNN,history,plays,0
+Word2Vec,KNN,history,politics,10
+Word2Vec,KNN,history,science,1
+Word2Vec,KNN,novels,history,0
+Word2Vec,KNN,novels,novels,25
+Word2Vec,KNN,novels,philosophy,0
+Word2Vec,KNN,novels,plays,0
+Word2Vec,KNN,novels,politics,0
+Word2Vec,KNN,novels,science,0
+Word2Vec,KNN,philosophy,history,0
+Word2Vec,KNN,philosophy,novels,0
+Word2Vec,KNN,philosophy,philosophy,22
+Word2Vec,KNN,philosophy,plays,1
+Word2Vec,KNN,philosophy,politics,2
+Word2Vec,KNN,philosophy,science,0
+Word2Vec,KNN,plays,history,1
+Word2Vec,KNN,plays,novels,3
+Word2Vec,KNN,plays,philosophy,0
+Word2Vec,KNN,plays,plays,3
+Word2Vec,KNN,plays,politics,0
+Word2Vec,KNN,plays,science,1
+Word2Vec,KNN,politics,history,2
+Word2Vec,KNN,politics,novels,0
+Word2Vec,KNN,politics,philosophy,2
+Word2Vec,KNN,politics,plays,1
+Word2Vec,KNN,politics,politics,19
+Word2Vec,KNN,politics,science,1
+Word2Vec,KNN,science,history,0
+Word2Vec,KNN,science,novels,0
+Word2Vec,KNN,science,philosophy,1
+Word2Vec,KNN,science,plays,0
+Word2Vec,KNN,science,politics,0
+Word2Vec,KNN,science,science,24
+Word2Vec,Logistic Regression,history,history,18
+Word2Vec,Logistic Regression,history,novels,0
+Word2Vec,Logistic Regression,history,philosophy,2
+Word2Vec,Logistic Regression,history,plays,0
+Word2Vec,Logistic Regression,history,politics,3
+Word2Vec,Logistic Regression,history,science,2
+Word2Vec,Logistic Regression,novels,history,0
+Word2Vec,Logistic Regression,novels,novels,25
+Word2Vec,Logistic Regression,novels,philosophy,0
+Word2Vec,Logistic Regression,novels,plays,0
+Word2Vec,Logistic Regression,novels,politics,0
+Word2Vec,Logistic Regression,novels,science,0
+Word2Vec,Logistic Regression,philosophy,history,0
+Word2Vec,Logistic Regression,philosophy,novels,0
+Word2Vec,Logistic Regression,philosophy,philosophy,23
+Word2Vec,Logistic Regression,philosophy,plays,0
+Word2Vec,Logistic Regression,philosophy,politics,2
+Word2Vec,Logistic Regression,philosophy,science,0
+Word2Vec,Logistic Regression,plays,history,2
+Word2Vec,Logistic Regression,plays,novels,4
+Word2Vec,Logistic Regression,plays,philosophy,1
+Word2Vec,Logistic Regression,plays,plays,0
+Word2Vec,Logistic Regression,plays,politics,0
+Word2Vec,Logistic Regression,plays,science,1
+Word2Vec,Logistic Regression,politics,history,6
+Word2Vec,Logistic Regression,politics,novels,2
+Word2Vec,Logistic Regression,politics,philosophy,2
+Word2Vec,Logistic Regression,politics,plays,0
+Word2Vec,Logistic Regression,politics,politics,15
+Word2Vec,Logistic Regression,politics,science,0
+Word2Vec,Logistic Regression,science,history,0
+Word2Vec,Logistic Regression,science,novels,1
+Word2Vec,Logistic Regression,science,philosophy,1
+Word2Vec,Logistic Regression,science,plays,0
+Word2Vec,Logistic Regression,science,politics,0
+Word2Vec,Logistic Regression,science,science,23

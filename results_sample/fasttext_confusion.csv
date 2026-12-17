@@ -1,0 +1,181 @@
+representation,classifier,true_theme,predicted_theme,count
+FastText,SVM,history,history,18
+FastText,SVM,history,novels,1
+FastText,SVM,history,philosophy,0
+FastText,SVM,history,plays,0
+FastText,SVM,history,politics,5
+FastText,SVM,history,science,1
+FastText,SVM,novels,history,1
+FastText,SVM,novels,novels,24
+FastText,SVM,novels,philosophy,0
+FastText,SVM,novels,plays,0
+FastText,SVM,novels,politics,0
+FastText,SVM,novels,science,0
+FastText,SVM,philosophy,history,1
+FastText,SVM,philosophy,novels,0
+FastText,SVM,philosophy,philosophy,21
+FastText,SVM,philosophy,plays,0
+FastText,SVM,philosophy,politics,3
+FastText,SVM,philosophy,science,0
+FastText,SVM,plays,history,2
+FastText,SVM,plays,novels,4
+FastText,SVM,plays,philosophy,1
+FastText,SVM,plays,plays,0
+FastText,SVM,plays,politics,1
+FastText,SVM,plays,science,0
+FastText,SVM,politics,history,6
+FastText,SVM,politics,novels,2
+FastText,SVM,politics,philosophy,1
+FastText,SVM,politics,plays,0
+FastText,SVM,politics,politics,16
+FastText,SVM,politics,science,0
+FastText,SVM,science,history,1
+FastText,SVM,science,novels,1
+FastText,SVM,science,philosophy,2
+FastText,SVM,science,plays,0
+FastText,SVM,science,politics,0
+FastText,SVM,science,science,21
+FastText,Decision Tree,history,history,17
+FastText,Decision Tree,history,novels,0
+FastText,Decision Tree,history,philosophy,3
+FastText,Decision Tree,history,plays,1
+FastText,Decision Tree,history,politics,4
+FastText,Decision Tree,history,science,0
+FastText,Decision Tree,novels,history,0
+FastText,Decision Tree,novels,novels,23
+FastText,Decision Tree,novels,philosophy,0
+FastText,Decision Tree,novels,plays,1
+FastText,Decision Tree,novels,politics,1
+FastText,Decision Tree,novels,science,0
+FastText,Decision Tree,philosophy,history,2
+FastText,Decision Tree,philosophy,novels,0
+FastText,Decision Tree,philosophy,philosophy,19
+FastText,Decision Tree,philosophy,plays,1
+FastText,Decision Tree,philosophy,politics,2
+FastText,Decision Tree,philosophy,science,1
+FastText,Decision Tree,plays,history,2
+FastText,Decision Tree,plays,novels,2
+FastText,Decision Tree,plays,philosophy,1
+FastText,Decision Tree,plays,plays,1
+FastText,Decision Tree,plays,politics,1
+FastText,Decision Tree,plays,science,1
+FastText,Decision Tree,politics,history,4
+FastText,Decision Tree,politics,novels,0
+FastText,Decision Tree,politics,philosophy,0
+FastText,Decision Tree,politics,plays,5
+FastText,Decision Tree,politics,politics,16
+FastText,Decision Tree,politics,science,0
+FastText,Decision Tree,science,history,2
+FastText,Decision Tree,science,novels,0
+FastText,Decision Tree,science,philosophy,0
+FastText,Decision Tree,science,plays,1
+FastText,Decision Tree,science,politics,0
+FastText,Decision Tree,science,science,22
+FastText,Random Forest,history,history,19
+FastText,Random Forest,history,novels,0
+FastText,Random Forest,history,philosophy,2
+FastText,Random Forest,history,plays,0
+FastText,Random Forest,history,politics,3
+FastText,Random Forest,history,science,1
+FastText,Random Forest,novels,history,0
+FastText,Random Forest,novels,novels,22
+FastText,Random Forest,novels,philosophy,0
+FastText,Random Forest,novels,plays,1
+FastText,Random Forest,novels,politics,2
+FastText,Random Forest,novels,science,0
+FastText,Random Forest,philosophy,history,2
+FastText,Random Forest,philosophy,novels,0
+FastText,Random Forest,philosophy,philosophy,22
+FastText,Random Forest,philosophy,plays,0
+FastText,Random Forest,philosophy,politics,1
+FastText,Random Forest,philosophy,science,0
+FastText,Random Forest,plays,history,1
+FastText,Random Forest,plays,novels,3
+FastText,Random Forest,plays,philosophy,0
+FastText,Random Forest,plays,plays,1
+FastText,Random Forest,plays,politics,2
+FastText,Random Forest,plays,science,1
+FastText,Random Forest,politics,history,5
+FastText,Random Forest,politics,novels,0
+FastText,Random Forest,politics,philosophy,2
+FastText,Random Forest,politics,plays,0
+FastText,Random Forest,politics,politics,18
+FastText,Random Forest,politics,science,0
+FastText,Random Forest,science,history,0
+FastText,Random Forest,science,novels,0
+FastText,Random Forest,science,philosophy,1
+FastText,Random Forest,science,plays,0
+FastText,Random Forest,science,politics,0
+FastText,Random Forest,science,science,24
+FastText,KNN,history,history,15
+FastText,KNN,history,novels,0
+FastText,KNN,history,philosophy,0
+FastText,KNN,history,plays,2
+FastText,KNN,history,politics,7
+FastText,KNN,history,science,1
+FastText,KNN,novels,history,0
+FastText,KNN,novels,novels,24
+FastText,KNN,novels,philosophy,0
+FastText,KNN,novels,plays,0
+FastText,KNN,novels,politics,1
+FastText,KNN,novels,science,0
+FastText,KNN,philosophy,history,0
+FastText,KNN,philosophy,novels,0
+FastText,KNN,philosophy,philosophy,21
+FastText,KNN,philosophy,plays,0
+FastText,KNN,philosophy,politics,3
+FastText,KNN,philosophy,science,1
+FastText,KNN,plays,history,0
+FastText,KNN,plays,novels,4
+FastText,KNN,plays,philosophy,0
+FastText,KNN,plays,plays,3
+FastText,KNN,plays,politics,0
+FastText,KNN,plays,science,1
+FastText,KNN,politics,history,3
+FastText,KNN,politics,novels,1
+FastText,KNN,politics,philosophy,2
+FastText,KNN,politics,plays,0
+FastText,KNN,politics,politics,19
+FastText,KNN,politics,science,0
+FastText,KNN,science,history,1
+FastText,KNN,science,novels,0
+FastText,KNN,science,philosophy,1
+FastText,KNN,science,plays,0
+FastText,KNN,science,politics,0
+FastText,KNN,science,science,23
+FastText,Logistic Regression,history,history,17
+FastText,Logistic Regression,history,novels,2
+FastText,Logistic Regression,history,philosophy,2
+FastText,Logistic Regression,history,plays,0
+FastText,Logistic Regression,history,politics,2
+FastText,Logistic Regression,history,science,2
+FastText,Logistic Regression,novels,history,1
+FastText,Logistic Regression,novels,novels,24
+FastText,Logistic Regression,novels,philosophy,0
+FastText,Logistic Regression,novels,plays,0
+FastText,Logistic Regression,novels,politics,0
+FastText,Logistic Regression,novels,science,0
+FastText,Logistic Regression,philosophy,history,1
+FastText,Logistic Regression,philosophy,novels,0
+FastText,Logistic Regression,philosophy,philosophy,23
+FastText,Logistic Regression,philosophy,plays,0
+FastText,Logistic Regression,philosophy,politics,1
+FastText,Logistic Regression,philosophy,science,0
+FastText,Logistic Regression,plays,history,1
+FastText,Logistic Regression,plays,novels,4
+FastText,Logistic Regression,plays,philosophy,1
+FastText,Logistic Regression,plays,plays,0
+FastText,Logistic Regression,plays,politics,1
+FastText,Logistic Regression,plays,science,1
+FastText,Logistic Regression,politics,history,5
+FastText,Logistic Regression,politics,novels,3
+FastText,Logistic Regression,politics,philosophy,3
+FastText,Logistic Regression,politics,plays,0
+FastText,Logistic Regression,politics,politics,13
+FastText,Logistic Regression,politics,science,1
+FastText,Logistic Regression,science,history,0
+FastText,Logistic Regression,science,novels,1
+FastText,Logistic Regression,science,philosophy,1
+FastText,Logistic Regression,science,plays,0
+FastText,Logistic Regression,science,politics,0
+FastText,Logistic Regression,science,science,23
